@@ -56,3 +56,5 @@ npm run dev
 - Not cancelling queries before optimistic updates
 
 Good luck! Have fun and talk through your reasoning.
+
+<!-- Veracode scan trigger -->
